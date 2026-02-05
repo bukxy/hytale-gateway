@@ -4,9 +4,13 @@ A Laravel package to query Hytale servers and retrieve real-time server informat
 (online status, map, players, etc.).
 
 ✅ Tested with Laravel 12
+
 ✅ Multi-server support
+
 ✅ Configurable
+
 ✅ Frontend-friendly response
+
 
 ✨ Features
 - 🔌 Query Hytale servers via UDP
@@ -21,13 +25,20 @@ A Laravel package to query Hytale servers and retrieve real-time server informat
 
 Before using this package, you must install and run the Hytale query server.
 
-This package does not work alone: it communicates with an external Java .jar that exposes the Hytale server data via UDP.
+This package does not work alone, it communicates with an external Java .jar that exposes the Hytale server data via UDP.
 
 ✅ Required: Hytale Simple Query
+
 You must install Hytale Simple Query and follow its documentation before continuing:
 
 👉 Hytale Simple Query (Java server)
 🔗 https://github.com/Yamiru/Hytale-Simple-query/tree/main
+
+---
+
+## 🖼️ Screenshots
+<img width="338" height="171" alt="Screenshot 2026-02-05 181402" src="https://github.com/user-attachments/assets/0fa569d8-1822-425a-a68b-f242a47e3851" />
+<img width="339" height="173" alt="Screenshot 2026-02-05 181336" src="https://github.com/user-attachments/assets/a7e9fe17-2dc2-4915-9f15-3eb644021d01" />
 
 ---
 
