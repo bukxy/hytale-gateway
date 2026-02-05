@@ -1,0 +1,32 @@
+{
+  "name": "bukxy/hytale-gateway",
+  "version": "0.1.0",
+  "type": "library",
+  "description": "Access data using the java plugin",
+  "homepage": "https://github.com/bukxy/hytale-gateway",
+  "keywords": ["hyGate"],
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Nicolas Peron",
+      "email": "peron.nicolas2@gmail.com"
+    }
+  ],
+  "autoload": {
+    "psr-4": {
+      "Bukxy\\HytaleGateway\\": "src/"
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "Bukxy\\HytaleGateway\\HytaleGatewayServiceProvider"
+      ]
+    }
+  },
+  "require": {
+    "php": "^8.2"
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}
